@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Dukaan Sahayak — Kirana Shop Assistant</title>
+  <meta name="claude:search" content="An AI assistant for a kirana shop. Tell it a task in Hindi, Hinglish or English and it records sales, stock and udhaar. Includes tap-to-bill, stock alerts, reports and WhatsApp payment reminders.">
+  <meta name="theme-color" content="#FFC81E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile & Tablet Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">₹</div>
+        <div class="brand-text">
+          <div class="brand-name" id="topbar-shop">Dukaan Sahayak</div>
+          <div class="brand-sub">Kirana Shop Assistant</div>
+        </div>
+      </div>
+      <div class="topbar-actions" id="topbar-lang"></div>
+    </header>
+
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">₹</div>
+        <div class="brand-text">
+          <div class="brand-name" id="sidebar-shop">Dukaan Sahayak</div>
+          <div class="brand-sub">Smart Shop Manager</div>
+        </div>
+      </div>
+      <nav class="side-nav" id="side-nav"></nav>
+      <div class="side-footer">
+        <div class="small muted">App Language</div>
+        <div id="sidebar-lang"></div>
+      </div>
+    </aside>
+
+    <!-- Main Dynamic View Area -->
+    <main class="main-content" id="main-content" tabindex="-1"></main>
+  </div>
+
+  <!-- Mobile Floating Bill Bar -->
+  <div class="mobile-bill-bar hidden" id="mobile-bill-bar"></div>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Mobile navigation"></nav>
+
+  <!-- Toast, Modal & Print Receipt Roots -->
+  <div id="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root"></div>
+  <div id="print-area"></div>
+
+  <!-- Ordered classic scripts for full file:// and http:// compatibility (zero build step) -->
+  <script src="js/i18n.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/whatsapp.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
